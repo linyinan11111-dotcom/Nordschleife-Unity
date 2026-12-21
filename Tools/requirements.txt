@@ -1,0 +1,10 @@
+numpy>=2.1
+scipy>=1.15
+pyproj>=3.7
+rasterio>=1.4
+Pillow>=11
+shapely>=2.1
+requests>=2.32
+mapbox-earcut>=2.0
+laspy>=2.6
+lazrs>=0.7

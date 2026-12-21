@@ -1,0 +1,289 @@
+{
+  "credits": "©GeoBasis-DE / LVermGeoRP · © OpenStreetMap contributors",
+  "epsg": 25832,
+  "easting": 351600,
+  "northing": 5577700,
+  "low": 296.92999267578125,
+  "high": 714.530029296875,
+  "width": 7000,
+  "depth": 5700,
+  "tileX": 7,
+  "tileZ": 6,
+  "resolution": 1025,
+  "stations": 20788,
+  "names": [
+    {
+      "name": "T13",
+      "index": 0,
+      "way": 41395670
+    },
+    {
+      "name": "Sabine-Schmitz-Kurve",
+      "index": 229,
+      "way": 1009142894
+    },
+    {
+      "name": "Hatzenbogen",
+      "index": 344,
+      "way": 1009142895
+    },
+    {
+      "name": "Hatzenbach",
+      "index": 812,
+      "way": 799394496
+    },
+    {
+      "name": "Hocheichen",
+      "index": 1407,
+      "way": 799394497
+    },
+    {
+      "name": "Quiddelbacher Höhe",
+      "index": 2001,
+      "way": 41395684
+    },
+    {
+      "name": "Flugplatz",
+      "index": 2337,
+      "way": 799394498
+    },
+    {
+      "name": "Schwedenkreuz",
+      "index": 3033,
+      "way": 799394499
+    },
+    {
+      "name": "Aremberg",
+      "index": 3790,
+      "way": 799394500
+    },
+    {
+      "name": "Fuchsröhre",
+      "index": 4173,
+      "way": 799394501
+    },
+    {
+      "name": "Adenauer Forst",
+      "index": 5035,
+      "way": 799394502
+    },
+    {
+      "name": "Metzgesfeld",
+      "index": 5538,
+      "way": 799394503
+    },
+    {
+      "name": "Kallenhard",
+      "index": 6247,
+      "way": 799394504
+    },
+    {
+      "name": "Spiegelkurve",
+      "index": 6764,
+      "way": 799394505
+    },
+    {
+      "name": "Dreifach-Rechts",
+      "index": 6950,
+      "way": 799394506
+    },
+    {
+      "name": "Wehrseifen",
+      "index": 7289,
+      "way": 799394507
+    },
+    {
+      "name": "Breidscheid",
+      "index": 7687,
+      "way": 683061813
+    },
+    {
+      "name": "Exmühle",
+      "index": 8180,
+      "way": 245166664
+    },
+    {
+      "name": "Lauda-Links",
+      "index": 8579,
+      "way": 799394508
+    },
+    {
+      "name": "Bergwerk",
+      "index": 8938,
+      "way": 799394509
+    },
+    {
+      "name": "Senkenlinks",
+      "index": 9342,
+      "way": 683061804
+    },
+    {
+      "name": "Kesselchen",
+      "index": 10010,
+      "way": 799394510
+    },
+    {
+      "name": "Mutkurve",
+      "index": 10795,
+      "way": 799394511
+    },
+    {
+      "name": "Klostertal",
+      "index": 11174,
+      "way": 799394512
+    },
+    {
+      "name": "Steilstrecke",
+      "index": 11524,
+      "way": 799394513
+    },
+    {
+      "name": "Karussell",
+      "index": 12057,
+      "way": 414785755
+    },
+    {
+      "name": "Hohe Acht",
+      "index": 12210,
+      "way": 414785756
+    },
+    {
+      "name": "Hedwigshöhe",
+      "index": 13329,
+      "way": 799394515
+    },
+    {
+      "name": "Wippermann",
+      "index": 13485,
+      "way": 799394514
+    },
+    {
+      "name": "Eschbach",
+      "index": 13801,
+      "way": 799394516
+    },
+    {
+      "name": "Brünnchen",
+      "index": 14224,
+      "way": 799394517
+    },
+    {
+      "name": "Eiskurve",
+      "index": 14711,
+      "way": 799394518
+    },
+    {
+      "name": "Pflanzgarten",
+      "index": 14897,
+      "way": 799394519
+    },
+    {
+      "name": "Sprunghügel",
+      "index": 15660,
+      "way": 799394520
+    },
+    {
+      "name": "Stefan-Bellof-S",
+      "index": 15924,
+      "way": 799394521
+    },
+    {
+      "name": "Schwalbenschwanz",
+      "index": 16359,
+      "way": 799394522
+    },
+    {
+      "name": "Mini-Karussell",
+      "index": 16850,
+      "way": 799394523
+    },
+    {
+      "name": "Galgenkopf",
+      "index": 17232,
+      "way": 799394524
+    },
+    {
+      "name": "Döttinger Höhe",
+      "index": 17949,
+      "way": 683303211
+    },
+    {
+      "name": "Antoniusbuche",
+      "index": 19187,
+      "way": 41792406
+    },
+    {
+      "name": "Tiergarten",
+      "index": 20090,
+      "way": 799394494
+    },
+    {
+      "name": "Hohenrain",
+      "index": 20380,
+      "way": 799394495
+    }
+  ],
+  "roadVertices": 353668,
+  "roadIndices": 1995648,
+  "buildings": 4355,
+  "railRuns": 184,
+  "railLength": 29383,
+  "seams": 71,
+  "lidarTiles": 56,
+  "osmVersion": 60,
+  "members": 53,
+  "planLength": 20788.44849469967,
+  "length3d": 20825.690724253705,
+  "minCenter": 334.7998094954917,
+  "maxCenter": 627.7332335141374,
+  "relief": 292.9334240186457,
+  "maxGrade": 0.16127548153883708,
+  "lidarStations": 20779,
+  "lidarReturns": 3176036,
+  "karussellBank": 9.826165668581407,
+  "karussellLocalBank": 19.35440040893799,
+  "karussellReturns": 39636,
+  "bridgeStations": 309,
+  "samples": 1372008,
+  "minimumGap": 0.02404292600294866,
+  "maxEdgeGap": 0.19566793933688587,
+  "p99EdgeGap": 0.08376053238394433,
+  "penetrations": 0,
+  "classes": [
+    0,
+    0,
+    540481871,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    950691347,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "groundSamples": 991170,
+  "objectSamples": 1093047,
+  "trees": 188687
+}

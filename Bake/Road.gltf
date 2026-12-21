@@ -1,0 +1,111 @@
+{
+  "asset": {
+    "version": "2.0",
+    "copyright": "\u00a9GeoBasis-DE / LVermGeoRP \u00b7 \u00a9 OpenStreetMap contributors"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "Nordschleife"
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "TEXCOORD_0": 1
+          },
+          "indices": 2,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "roughnessFactor": 0.92,
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "images": [
+    {
+      "uri": "Road.jpg"
+    }
+  ],
+  "textures": [
+    {
+      "source": 0
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 15055952,
+      "uri": "Road.bin"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 4244016,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4244016,
+      "byteLength": 2829344,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7073360,
+      "byteLength": 7982592,
+      "target": 34963
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 353668,
+      "type": "VEC3",
+      "min": [
+        444.3074645996094,
+        37.62440490722656,
+        -5275.8232421875
+      ],
+      "max": [
+        6572.251953125,
+        330.9084167480469,
+        -452.4747314453125
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 353668,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5125,
+      "count": 1995648,
+      "type": "SCALAR"
+    }
+  ]
+}

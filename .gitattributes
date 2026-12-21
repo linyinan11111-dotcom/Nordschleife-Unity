@@ -1,0 +1,11 @@
+* text=auto
+*.asset -text
+*.bytes binary
+*.bin binary
+*.laz binary
+*.png binary
+*.jpg binary
+*.cs text eol=lf
+*.shader text eol=lf
+*.py text eol=lf
+*.ps1 text eol=crlf

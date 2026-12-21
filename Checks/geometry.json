@@ -1,0 +1,11 @@
+{
+  "closed": true,
+  "lengthMeters": 20825.69094935986,
+  "triangles": 665216,
+  "terrainSpotMaxError": 0.0059814453125,
+  "samples": 1372008,
+  "minimumGap": 0.02402068690264514,
+  "maxEdgeGap": 0.19565929533303006,
+  "p99EdgeGap": 0.08374608327766624,
+  "penetrations": 0
+}
